@@ -3,8 +3,14 @@
 ## Avalon Grimoire invitation
 
 This record summarizes the supplied description of a Gmail Sent screenshot. The
-screenshot itself is not included in this repository; this is not a complete
-transcript of the message.
+image files are not stored in this repository (they could not be downloaded
+when this record was written); they are linked below as GitHub attachments.
+This is not a complete transcript of the message.
+
+Source screenshots:
+
+- <https://github.com/user-attachments/assets/8d18c0e9-e27b-4124-9f44-d1fa6ad9b10a>
+- <https://github.com/user-attachments/assets/d51ca331-cb5e-4d56-8bc3-def348e61a72>
 
 The conversation heading was “AVALON PORTAL - THERESA JET and JANET ROWAN”.
 The visible addressees were Janet, Sasha, and Theresa. Gmail displayed 3:53 PM
